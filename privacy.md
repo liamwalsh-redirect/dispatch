@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Dispatch Privacy Policy
 
-**Last updated:** November 24, 2026
+**Last updated:** December 9, 2026
 
 ## Summary
 
@@ -32,7 +32,7 @@ The following data is stored on your device and, where noted, synced across your
 - **Saved articles.** The articles you save: their address, title and source. Synced via iCloud. Saved articles are also downloaded, with their photos, so they open without a connection; those copies stay on this device.
 - **Reading history.** The articles you've opened recently (address, title, source, reading progress), kept for 14 days for Recently Read and to pick up where you left off. Synced via iCloud, without thumbnails. **Settings › Privacy & Data › Reading History** turns the Recently Read log off, and **Clear Recently Read** wipes it, on your other devices too once they sync. Dispatch still marks articles you've opened as read, so it can dim them, and syncs those marks.
 - **Reading preferences.** Your sources (including the ones you prefer or mute), appearance, hidden categories and display settings. Synced via iCloud.
-- **Followed topics and writers.** The topics and writers you follow. Synced via iCloud.
+- **Followed topics and writers.** The topics and writers you follow, and their alert settings. Synced via iCloud.
 - **Highlights, collections and queues.** Your highlights, collections, reading positions, listening queue, search history and mutes. Synced via iCloud.
 - **Custom feeds.** RSS feed addresses you add yourself. Synced via iCloud.
 - **Headline cache.** Recently fetched headlines, cached in a file on your device for offline access and a fast launch. On-device only.
@@ -99,14 +99,14 @@ To show you a story's full content, Dispatch also connects to:
 - **Trinity Media and Dow Jones,** for some publishers' narration. For The Information and WWD, Trinity's player loads in a web view you don't see, which keeps no cookies or website data, only until it names the story's narration file; it's closed then and plays nothing. Dispatch blocks the player's own measurement there, and any third-party ad, analytics or tracking code.
 - **Publishers' author pages,** for a writer's photo and bio. Most are read with no cookies, when you open one of the writer's stories or follow them, at most once a month for each writer. When you open a writer's page and Dispatch is missing their photo, title or bio, it loads that writer's page on the publisher's site once, the way it opens a story, with your sign-in to that publisher. A writer's photo loads from wherever their publisher's page keeps it, which for some sites is Gravatar.
 - **Brightcove,** the video service Politico and Golf Digest use. When you play one of their videos, or its turn comes in your playlist, Dispatch reads the publisher's Brightcove player settings and asks Brightcove for that video's stream, as the publisher's own player does: with no cookies, naming the publisher's site. The video plays in Dispatch's player.
-- **Charts and graphics** embedded in some stories, which load from their publisher in a web view that keeps no cookies or website data.
+- **Charts and graphics** embedded in some stories, which load from their publisher in a web view that keeps no cookies or website data. Some FT charts load as a picture from Datawrapper, the chart service the FT uses.
 - **Podcast hosts.**
 
 Each sees your IP address and the item requested, as any website would, and its own privacy policy applies. Dispatch sends them nothing else about you.
 
 ## Dispatch's browser
 
-Some pages open in Dispatch's own browser rather than its reader. Videos that Dispatch can't play in its own player or in YouTube's open on their story's page there, as do stories the reader can't show, pages you ask to see on the publisher's site, links in a story to sites Dispatch doesn't read, a writer's page on their publisher's site, and posts from X or Instagram whose app isn't installed. It has an address bar, back, forward, reload and share, and you can go anywhere from it, as in Safari. Nothing loads until you tap.
+Some pages open in Dispatch's own browser rather than its reader. Videos that Dispatch can't play in its own player or in YouTube's open on their story's page there, as do stories the reader can't show, pages you ask to see on the publisher's site, links in a story to sites Dispatch doesn't read, a writer's page on their publisher's site, and posts from X or Instagram whose app isn't installed. It shows the page's address, with back, forward, reload and share, and its links can take you anywhere, as in Safari. Nothing loads until you tap.
 
 It uses the same sign-ins as the rest of Dispatch, so you don't sign in again. Pages there run as they would in Safari, with the publisher's own ads and measurement; Dispatch doesn't block them there. Dispatch's only code in the browser finds the video on the page and scrolls to it, notes when the page starts playing so other audio can pause, and pauses the page's sound when other audio starts or you close it. It reads nothing else from the page and sends nothing off your device. Cookies and website data the pages set stay on this device with your sign-ins, and Delete All Data clears them.
 
@@ -145,6 +145,8 @@ If you turn on alerts for new magazine issues (**Settings › Notifications › 
 If you turn on alerts for new newsletter issues (**Settings › Notifications › New Issues › New Newsletter Issues**, or a newsletter's bell), Dispatch compares the issues it reads for those newsletters with the ones it saw before and alerts you on your device. When iOS gives Dispatch background time, it also reads the feeds of the newsletters you chose for this (see [Network Requests](#network-requests)). For The Daily Stoic, which Dispatch's editor publishes, Apple's CloudKit keeps a subscription instead, so its alert can come while Dispatch is closed. Turning them off, or Delete All Data, removes it.
 
 Live blog alerts (**Settings › Notifications › Live Blogs**) come from the headlines Dispatch already reads, for a source whose bell is on in Live or that you've marked Preferred, and are scheduled on your device.
+
+Alerts for the topics, people, companies and keywords you follow come from the headlines Dispatch already reads and are scheduled on your device. Their settings, including quiet hours, sync through your iCloud.
 
 Reminders for Bloomberg's Live Q&A sessions are scheduled on your device. If you ask to be told when a session's recording is posted, Dispatch reads that session's page on bloomberg.com up to five times, only while the app is open.
 
