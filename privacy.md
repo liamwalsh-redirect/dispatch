@@ -62,7 +62,7 @@ Delete All Data wipes all Dispatch data on this device: reading history and read
 Dispatch makes network requests in two situations:
 
 1. **When you use the app:** opening it, pulling to refresh, opening an article, playing audio or video, using Listen, and so on. While it's open, Dispatch also downloads some top stories ahead of time so they open quickly.
-2. **When iOS runs Background App Refresh.** Dispatch asks iOS for background refresh time. When iOS grants it, Dispatch fetches the latest headlines, today's papers and magazines from the sources you follow, the feeds of newsletters whose new-issue alerts you've turned on, and some top stories, so they're ready when you open the app. The stories it downloads in the background skip the built-in publishers you can sign in to, and newsletters.
+2. **When iOS runs Background App Refresh.** Dispatch asks iOS for background refresh time. When iOS grants it, Dispatch fetches the latest headlines, today's papers and magazines from the sources you follow, the feeds of newsletters whose new-issue alerts you've turned on, and some top stories, so they're ready when you open the app. If you've set an alert to Every story for a topic or person you follow, or you follow a writer and haven't turned off Writer Alerts, it also reads YouTube channels' public video lists and newsletters' feeds, each at most every two hours, to find videos and issues that match. The stories it downloads in the background skip the built-in publishers you can sign in to, and newsletters.
 
 The requests are:
 
