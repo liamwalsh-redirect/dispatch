@@ -34,6 +34,7 @@ The following data is stored on your device and, where noted, synced across your
 - **Reading Insights.** Counts of what you read and listen to, by day, source, topic, writer and hour, and each month's longest read, kept for 25 months. On-device only; your iPhone's own backup includes them. **Settings › Privacy & Data › Reading Insights** turns the counting off, and **Clear Reading Insights** wipes it.
 - **Reading preferences.** Your sources (including the ones you prefer or mute), appearance, hidden categories and display settings. Synced via iCloud.
 - **Followed topics and writers.** The topics and writers you follow, and their alert settings. Synced via iCloud.
+- **How a topic got here.** For each topic you follow, one line a day: the headline and address of that day's biggest story about it, and which of your sources ran it. At most 200 days for each topic. On-device only, and left out of your iPhone's backup. Unfollowing a topic deletes its lines.
 - **Highlights, collections and queues.** Your highlights, collections, reading positions, listening queue, search history and mutes. Synced via iCloud.
 - **Custom feeds.** RSS feed addresses you add yourself. Synced via iCloud.
 - **Headline cache.** Recently fetched headlines, cached in a file on your device for offline access and a fast launch. On-device only.
