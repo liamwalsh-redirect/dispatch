@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Dispatch Privacy Policy
 
-**Last updated:** December 23, 2026
+**Last updated:** December 24, 2026
 
 ## Summary
 
@@ -74,7 +74,7 @@ The requests are:
 - **Images.** Article photos and podcast artwork load from publishers' servers over HTTPS.
 - **Video lists.** Media › Videos and the Weekend's Watch & listen read each channel's public video feed from YouTube, and CNBC's own list for CNBC's videos, with no cookies, and show each video's picture from YouTube's image server. For a publisher's own video, Dispatch reads that video's page once, with no cookies, when its row first comes on screen, to show its picture, length and description.
 - **Live TV and video.** Bloomberg TV and CBS News live streams, and Bloomberg's videos, load when you choose to watch them. Bloomberg's videos and the CBS News stream are delivered by Google's ad-insertion service, which adds those publishers' ads to the stream. Dispatch's request for a Bloomberg video sends no cookies and no advertising identifier, and tells Google you've opted out of the sale of your personal information. Google receives your IP address and the video requested, and [Google's Privacy Policy](https://policies.google.com/privacy) applies. BBC News live plays BBC News's own stream on YouTube, in YouTube's embedded player (see [YouTube videos](#youtube-videos)); to pick the stream offered in your iPhone's region, Dispatch reads BBC News's public list of live streams from YouTube, at most once a day while BBC News is chosen, with no cookies; your region setting isn't sent. While BBC News's US stream plays, Dispatch also reads that day's schedule from bbc.co.uk, at most once a day, with no cookies.
-- **Podcasts.** Podcast feeds and episodes come from each podcast's own host.
+- **Podcasts.** Podcast feeds and episodes come from each podcast's own host. On Wi-Fi, Dispatch checks the shows' own feeds at most once a day after you open Media or Search, and keeps each show's 20 newest episodes in a file on your phone, so Search can find them.
 
 Background App Refresh follows the system switch (Settings › General › Background App Refresh) and runs only when iOS gives Dispatch time. Dispatch adds no identifier, analytics or advertising of its own to any of these requests. The only credentials sent are the ones you gave a publisher, and each goes only to that publisher.
 
@@ -121,6 +121,8 @@ Apple Foundation Models is available on iOS 26 and later, on devices with Apple 
 Apple Intelligence is a trademark of Apple Inc., registered in the U.S. and other countries.
 
 **Listen** reads stories aloud with Apple's voices, on your device, or plays the publisher's own audio where there is one (see Other services Dispatch uses). Nothing leaves your device for Apple's voices.
+
+When a newspaper's front page is full screen, Dispatch reads its headlines on your phone to open their stories. To lay out a long story, it finds the subject of the story's photo on your phone. Neither the page nor the photo is sent anywhere, and nothing that's found is saved.
 
 Dispatch sends nothing to OpenAI, and none of its AI features uses a server.
 
