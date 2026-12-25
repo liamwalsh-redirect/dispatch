@@ -4,23 +4,23 @@ title: Privacy Policy
 
 # Dispatch Privacy Policy
 
-**Last updated:** December 24, 2026
+**Last updated:** December 25, 2026
 
 ## Summary
 
 Dispatch is a local-first news reader for iPhone. It has no accounts, no analytics of its own, no tracking and no advertising of its own. What you read stays on your device and in your own iCloud.
 
-Some features connect to other companies, and this policy names each one, such as YouTube's player when you play a YouTube video and Google's video service for some publishers' streams. When Dispatch loads a publisher's page for its own features, it blocks the page's third-party ad, analytics and tracking code. Pages you open in Dispatch's browser run as they would in Safari.
+Some features connect to other companies, and this policy names each one, such as YouTube's player when you play a YouTube video, X when a story includes one of its posts, and Google's video service for some publishers' streams. When Dispatch loads a publisher's page for its own features, it blocks the page's third-party ad, analytics and tracking code. Pages you open in Dispatch's browser run as they would in Safari.
 
 ## Data Collection
 
 Dispatch itself collects no personal data. Specifically:
 
 - **No user accounts.** The app requires no sign-up, login or registration to use.
-- **No analytics of our own.** Dispatch itself sends no analytics, crash reports or telemetry. When Dispatch loads a publisher's page for you (to read or listen to a story, load today's paper, show a writer's page or sign in), it blocks the page's third-party ad, analytics and tracking code; the publisher's own measurement on its own site can still run. YouTube's player, and pages you open in Dispatch's browser, run as they would in Safari and may measure use.
+- **No analytics of our own.** Dispatch itself sends no analytics, crash reports or telemetry. When Dispatch loads a publisher's page for you (to read or listen to a story, load today's paper, show a writer's page or sign in), it blocks the page's third-party ad, analytics and tracking code; the publisher's own measurement on its own site can still run. YouTube's player, and pages you open in Dispatch's browser, run as they would in Safari and may measure use. Posts from X run X's own code, and X may measure views of them.
 - **No tracking.** No advertising identifiers, no device fingerprinting, no cross-app tracking. The app shows no App Tracking Transparency prompt because it doesn't track you.
 - **No advertising of our own.** Dispatch shows no ads and contains no ad SDKs. Videos and live streams from publishers, and YouTube's player, can include ads that those companies serve. Pages you open in Dispatch's browser show the publisher's own ads, as they would in Safari.
-- **No third-party SDKs.** The app is built only on Apple's frameworks. To play YouTube videos it loads YouTube's embedded player (see [YouTube videos](#youtube-videos)).
+- **No third-party SDKs.** The app is built only on Apple's frameworks. To play YouTube videos it loads YouTube's embedded player (see [YouTube videos](#youtube-videos)). To show posts from X it loads X's embed.
 - **No Dispatch servers.** Dispatch has no backend of its own. Dispatches (the editor's picks) is read from Apple's CloudKit, and if you turn on notifications for new picks, new magazine issues or new issues of The Daily Stoic, Apple keeps a subscription for your iCloud account so it can deliver them. The developer receives only emails you choose to send from Send Feedback or "Found a bug? Tell me."
 
 The App Store privacy label for Dispatch, and why, is at the end of this policy.
@@ -91,7 +91,7 @@ Using Dispatch means agreeing to the [YouTube Terms of Service](https://www.yout
 
 To show you a story's full content, Dispatch also connects to:
 
-- **X,** to show posts embedded in articles. It sends the post's number, with no cookies.
+- **X,** to show posts embedded in articles. The post is X's own embed, and loads when you reach its card or the card before it. X receives your IP address, the post's number and what any web page can see, such as your type of device, and its code runs inside the card. X may record that the post was viewed. Dispatch asks X not to track you and keeps none of its cookies.
 - **Instagram,** to show posts embedded in articles. It asks only for that post's public embed page, with no cookies.
 - **PressReader,** for the FT's print edition, its front page and its weekend magazines, and for The Wall Street Journal's front page.
 - **Arena,** the live-blog service ESPN uses. ESPN's live blogs are read from Arena's page for that blog, its text only.
@@ -159,7 +159,7 @@ Send Feedback and "Found a bug? Tell me." open an email to dispatch.news@icloud.
 
 ## Apple Watch, widgets, extensions and Siri
 
-- **Apple Watch.** Your iPhone shares headlines, and the articles you open or save from the watch, with Dispatch on your Apple Watch, and Delete All Data clears the watch. When your iPhone can't send headlines, the watch can fetch two publishers' public feeds itself.
+- **Apple Watch.** Your iPhone shares headlines, and the articles you open or save from the watch, with Dispatch on your Apple Watch, and Delete All Data clears the watch. When your iPhone can't send headlines, the watch can fetch two publishers' public feeds itself. If you choose which sources reach your watch, Dispatch keeps that choice on your iPhone and your watch, and Delete All Data deletes it.
 - **Widgets.** Widgets read headlines and saves from storage shared on this device. The Home Screen widget can also fetch a few publishers' public feeds itself, without your sign-ins.
 - **Safari extension.** The Safari extension remembers, on this device, up to 100 pages where you closed its bar. It makes no network requests.
 - **Share extension.** Open in Dispatch News, in the share sheet, opens a link in Dispatch and makes no network requests.
